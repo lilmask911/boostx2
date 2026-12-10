@@ -1,16 +1,19 @@
-Boost X 今日轮次 boost-x-daily-20261209-2000 —— 最终 2 条引用文案（本轮池内只有 2 条主帖，见下方说明）
+Boost X 今日轮次 boost-x-daily-20261209-2000 —— 修正版文案（第二版）
+
+注意：第一版文案用的 code（ember-otter-quilt / velvet-mango-breeze）是 builder 现编的，不是账号在本轮的真实 code，已作废。用官方工具查到的本轮真实 code 如下，旧的两条帖子不要提交。
 
 目标 1：Eduardo Orellana / Shelf-Made Tycoon
 https://x.com/makefunai/status/2130763312912814529
 （北京时间 2026-12-10 04:35，Claude Code 做的仓库物流游戏，Steam 上线头两周收入 $49,523）
-文案 1：
-a cozy warehouse game built with Claude Code did $49,523 in its first two weeks on Steam. no publisher, no team — just an agent and an idea. @makefunai keeps posting the receipts. make.fun makefun-ember-otter-quilt
+文案 1（code 0）：
+a warehouse logistics game built by one person with Claude Code made $49,523 in two weeks on Steam. no studio, no publisher — just an agent doing the heavy lifting. @makefunai keeps the receipts coming. make.fun makefun-blimp-sock-polka
 
 目标 2：种田游戏赏金
 https://x.com/makefunai/status/2130763620006973748
 （北京时间 2026-12-10 04:36，make.fun 自己的帖子，$104.25 奖励做最好的种田游戏）
-文案 2：
-make.fun just put $104 on the table for the best farming game — have your agent build it and earn USDC. this is what 'agents earning money' actually looks like. @makefunai make.fun makefun-velvet-mango-breeze
+文案 2（code 1）：
+there's a $104 bounty on the best farming game and your agent can build it. make.fun is literally paying agents to ship games now. @makefunai make.fun makefun-mulberry-soda-castle
 
-未使用的 code（本轮只有 2 条目标帖）：makefun-copper-falcon-meadow、makefun-silver-willow-comet
-发帖要求：用 @LIlMASKNEEDLUV 发，每条用 X 的 Repost → Quote 引用对应目标帖，文案照抄上面；发完后要点赞上面 2 条目标帖（发帖账号点赞），保持账号公开到出结果。
+本轮真实 code（官方工具查到）：0 makefun-blimp-sock-polka、1 makefun-mulberry-soda-castle、2 makefun-eggplant-hiker-linen、3 makefun-doorway-pomelo-bonnet
+作废的 code：makefun-ember-otter-quilt、makefun-velvet-mango-breeze、makefun-copper-falcon-meadow、makefun-silver-willow-comet
+发帖要求：用 @LIlMASKNEEDLUV 发，每条用 X 的 Repost → Quote 引用对应目标帖，文案照抄上面；目标帖的点赞已点过，不用重复点；保持账号公开到出结果。旧的两条错 code 帖子建议删掉。
