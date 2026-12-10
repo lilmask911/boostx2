@@ -17,3 +17,23 @@ there's a $104 bounty on the best farming game and your agent can build it. make
 本轮真实 code（官方工具查到）：0 makefun-blimp-sock-polka、1 makefun-mulberry-soda-castle、2 makefun-eggplant-hiker-linen、3 makefun-doorway-pomelo-bonnet
 作废的 code：makefun-ember-otter-quilt、makefun-velvet-mango-breeze、makefun-copper-falcon-meadow、makefun-silver-willow-comet
 发帖要求：用 @LIlMASKNEEDLUV 发，每条用 X 的 Repost → Quote 引用对应目标帖，文案照抄上面；目标帖的点赞已点过，不用重复点；保持账号公开到出结果。旧的两条错 code 帖子建议删掉。
+
+---
+
+追加（第三轮，2026-12-10 18:20 发布）：池子按 floor 帖 ID 算，上一轮的 Robby / Aaron 两条也在本轮池内，第一名 tenpoles 引的也是这两条，所以补 2 条凑满 4 条。
+
+目标 3：Robby Houston / Heyron
+https://x.com/makefunai/status/2130624450911736060
+（非程序员，用 AI agents 做了 Heyron，卖托管 AI agents，每月 $49，TrustMRR 显示 Stripe 验证总收入 $327,837）
+文案 3（code 2）：
+not a programmer. built Heyron with AI agents and it's doing $327,837 in verified Stripe revenue, selling hosted agents at $49 a month. the 'you need to learn to code' era is over. @makefunai make.fun makefun-eggplant-hiker-linen
+新帖：https://x.com/LIlMASKNEEDLUV/status/2130970904704508032
+
+目标 4：Aaron Francis / Solo
+https://x.com/makefunai/status/2130578511681470745
+（用 AI coding agents 做了 Solo，一个跑 coding agents 的桌面 App，到 2026 年 3 月销售额近 $11K，全程没开过 IDE）
+文案 4（code 3）：
+built Solo with AI coding agents and never opened an IDE once. a desktop app for running coding agents, almost $11K in sales. the tool builds the tool now. @makefunai make.fun makefun-doorway-pomelo-bonnet
+新帖：https://x.com/LIlMASKNEEDLUV/status/2130970971922379147
+
+两条目标原帖均已点赞（2026-12-10 18:23 Mac Chrome 核对：Robby 378 赞、Aaron 284 赞，红心）。
